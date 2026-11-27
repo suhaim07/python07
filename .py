@@ -1,11 +1,6 @@
-def third_largest(numbers):
-    distinct = sorted(set(numbers), reverse=True)
-
-    if len(distinct) < 3:
-        raise ValueError("List needs at least three distinct numbers")
-
-    return distinct[2]
-
-
-values = [10, 20, 4, 45, 99]
-print(third_largest(values))
+n = [1,9,44,99,54,77]
+n.sort()
+largest = n[-1]
+s_largest = n[-2]
+print("largest = ",largest)
+print("second larrgest = ",s_largest)
