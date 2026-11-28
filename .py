@@ -1,6 +1,4 @@
-n = [1,9,44,99,54,77]
-n.sort()
-largest = n[-1]
-s_largest = n[-2]
-print("largest = ",largest)
-print("second larrgest = ",s_largest)
+n = [1,1,3,1,3,5,2,4,5,2,3,4,5,3,3,4,4,5]
+
+for i in dict.fromkeys(n):
+    print(f"{i} occured {n.count(i)} times")
